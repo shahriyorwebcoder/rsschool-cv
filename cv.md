@@ -27,8 +27,8 @@ Docker, Git, Github, CI/CD Awareness
 
 Code samples
 
-function stringToArray(string) {
-  return string.split(' ');
+function stringToArray(shahriyor) {
+  return shahriyor.split(' ');
 }
 
 
